@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="gallery">
+  <h2>Image Gallery</h2>
+
+  <div class="gallery-container">
+    <img src="https://picsum.photos/300?1" onclick="openImage(this.src)">
+    <img src="https://picsum.photos/300?2" onclick="openImage(this.src)">
+    <img src="https://picsum.photos/300?3" onclick="openImage(this.src)">
+    <img src="https://picsum.photos/300?4" onclick="openImage(this.src)">
+    <p>Enter the mouse on the picture for zoom</p>
+  </div>
+</section>
+
+<!-- Popup Image -->
+<div id="popup" class="popup">
+  <span onclick="closeImage()">×</span>
+  <img id="popup-img">
+</div>
+<script src="index.js"></script>
+</body>
+</html>
